@@ -78,7 +78,7 @@ const GAMES = [
     id: "dobes-workshop",
     title: "DOBE's Workshop",
     tagline: "The factory was shut down. The machines weren't.",
-    cover: null,
+    cover: "assets/dobes-workshop.webp",
     shots: [],
     about: [
       "A first-person horror game set in an abandoned AI and computer factory. Explore dark halls, solve what happened, and stay away from DOBE.",
