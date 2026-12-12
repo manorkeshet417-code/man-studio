@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Man Studio™ — Rush into the Future</title>
+  <meta name="description" content="Man Studio is an independent game studio. Color Under Pressure, Wobbleworks, Twelve Points, DOBE's Workshop and more — all free to play.">
+  <meta property="og:title" content="Man Studio™ — Rush into the Future">
+  <meta property="og:description" content="Independent games. Free to play.">
+  <meta property="og:image" content="assets/logo-hero.webp">
+  <meta name="theme-color" content="#06071a">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Independent game studio</p>
+        <h1><span class="line">Rush into</span><span class="line"><span class="neon-cyan">the</span> <span class="neon-pink glitch" data-text="Future">Future</span></span></h1>
+        <p class="typer-line">We make games that are <span id="typer"></span></p>
+        <p class="lead">From the split-second color rush of <strong>Color Under Pressure</strong> to the toy-factory horror of <strong>Wobbleworks</strong> — every Man Studio game is free to play.</p>
+        <div class="hero-cta">
+          <a href="games.html" class="btn btn-lg">Explore games</a>
+          <a href="#play" class="btn btn-ghost btn-lg">▶ Play in browser</a>
+        </div>
+        <ul class="stats">
+          <li><b data-count="games">0</b><span>games</span></li>
+          <li><b data-count="released">0</b><span>out now</span></li>
+          <li><b data-count="5">0</b><span>engines</span></li>
+          <li><b>$0</b><span>to play</span></li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <div class="logo-frame" data-tilt>
+          <img src="assets/logo-hero.webp" alt="Man Studio neon logo" width="900" height="900">
+        </div>
+      </div>
+    </section>
+    <a href="#play" class="scroll-hint" aria-label="Scroll down"></a>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Unreal Engine</span><span>Unity</span><span>Roblox Studio</span><span>HTML5</span><span>JavaScript</span><span>Python · PyGame</span><span>Free to play</span>
+        <span>Unreal Engine</span><span>Unity</span><span>Roblox Studio</span><span>HTML5</span><span>JavaScript</span><span>Python · PyGame</span><span>Free to play</span>
+      </div>
+    </div>
+
+    <!-- PLAYABLE -->
+    <section class="section play-zone" id="play">
+      <div class="reveal">
+        <p class="eyebrow">Try it right now</p>
+        <h2>Can you handle the <span class="grad-text">pressure?</span></h2>
+        <p>A tiny taste of <strong>Color Under Pressure</strong>. Click the <strong>color of the ink</strong> — not the word. You've got 20 seconds.</p>
+        <p>Right answers build a streak (×2 after 5 in a row). Wrong answers cost 2 seconds. Keyboard: <span class="kbd">1</span> <span class="kbd">2</span> <span class="kbd">3</span> <span class="kbd">4</span></p>
+        <p>Your best score is saved on this device.</p>
+      </div>
+      <div id="stroop" class="reveal">
+        <div class="s-hud">
+          <div>SCORE<b class="s-score">0</b></div>
+          <div style="text-align:center">TIME<b class="s-time">20</b></div>
+          <div style="text-align:right">BEST<b class="s-best">0</b></div>
+        </div>
+        <div class="s-bar"><i></i></div>
+        <div class="s-word">READY?</div>
+        <div class="s-buttons"></div>
+        <div class="s-overlay">
+          <h3>COLOR RUSH</h3>
+          <p>Pick the ink color, not the word.</p>
+          <button class="btn btn-lg s-start">Start</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED -->
+    <section class="section">
+      <div class="section-head reveal">
+        <div><p class="eyebrow">Featured</p><h2>Our top games</h2></div>
+        <a href="games.html" class="link-arrow">See all games →</a>
+      </div>
+      <div class="grid" id="featured-games"></div>
+    </section>
+
+    <!-- SPOTLIGHT -->
+    <section class="section spotlight">
+      <div class="spotlight-media reveal" data-tilt>
+        <span class="badge released">Flagship series</span>
+        <img src="https://img.itch.zone/aW1nLzMxMjY2MDI0LnBuZw==/original/NsRbC1.png" alt="Color Under Pressure" loading="lazy">
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">The series</p>
+        <h2>The Color Under Pressure universe</h2>
+        <p>It started as a reaction game built on the Stroop effect. Now it's a whole universe: story chapters starring Chroma, a character-collecting RNG spin-off, the neon rhythm-platformer Pulse Dash, and a horror chapter on the way.</p>
+        <div class="series-row">
+          <a href="game.html?id=color-under-pressure">Original</a>
+          <a href="game.html?id=color-under-pressure-story">STORY</a>
+          <a href="game.html?id=color-under-pressure-story-2">Story 2</a>
+          <a href="game.html?id=color-under-pressurestory-chapter-3">Story 3</a>
+          <a href="game.html?id=color-under-pressure-rng">RNG</a>
+          <a href="game.html?id=color-under-pressure-pulse-dash">Pulse Dash</a>
+          <a href="game.html?id=color-under-pressure-the-fadein">The Fading</a>
+        </div>
+        <a href="games.html?filter=cup" class="btn">Explore the series</a>
+      </div>
+    </section>
+
+    <!-- NEXT UP -->
+    <section class="section">
+      <div class="section-head reveal">
+        <div><p class="eyebrow">Coming soon</p><h2>What's next</h2></div>
+        <a href="roadmap.html" class="link-arrow">Full roadmap →</a>
+      </div>
+      <ul class="next-up" id="next-up"></ul>
+    </section>
+
+    <!-- UNIVERSE PREVIEW -->
+    <section class="section">
+      <div class="section-head reveal">
+        <div><p class="eyebrow">Beyond games</p><h2>Events, music &amp; more</h2></div>
+        <a href="universe.html" class="link-arrow">Explore the universe →</a>
+      </div>
+      <div class="ugrid" id="home-universe"></div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="cta-band reveal">
+        <h2>Join the <span class="neon-pink">community</span></h2>
+        <p>Early builds, behind-the-scenes, events and game jams — it all happens on our Discord.</p>
+        <div class="hero-cta">
+          <a href="https://discord.gg/BgMNC4qURB" target="_blank" rel="noopener" class="btn btn-lg btn-discord">Join the Discord</a>
+          <a href="contact.html" class="btn btn-ghost btn-lg">All socials</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
